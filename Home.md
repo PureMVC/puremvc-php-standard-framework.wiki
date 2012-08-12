@@ -6,7 +6,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Unit Tests](https://github.com/PureMVC/puremvc-php-standard-unittests/wiki)
 
 ## Status
-Production - [Version 1.0](https://github.com/PureMVC/puremvc-php-standard-framework/blob/master/version.txt)
+Production - [Version 1.0.3](https://github.com/PureMVC/puremvc-php-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [PHP](http://en.wikipedia.org/wiki/PHP)
